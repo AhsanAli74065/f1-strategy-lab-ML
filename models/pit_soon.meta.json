@@ -1,0 +1,91 @@
+{
+ "name": "pit_soon",
+ "task": "classification",
+ "target": "pit_soon",
+ "features": {
+  "num": [
+   "lap_number",
+   "laps_remaining",
+   "tyre_age",
+   "stint_number",
+   "position",
+   "track_temp",
+   "rain",
+   "lap_delta"
+  ],
+  "cat": [
+   "compound",
+   "circuit"
+  ]
+ },
+ "classes": [
+  "0",
+  "1"
+ ],
+ "labels": {
+  "0": "no stop soon",
+  "1": "stop within 3 laps"
+ },
+ "options": {
+  "circuit": [
+   "Austin",
+   "Baku",
+   "Catalunya",
+   "Hungaroring",
+   "Imola",
+   "Interlagos",
+   "Jeddah",
+   "Kuala Lumpur",
+   "Las Vegas",
+   "Lusail",
+   "Madring",
+   "Melbourne",
+   "Mexico City",
+   "Miami",
+   "Monte Carlo",
+   "Montreal",
+   "Monza",
+   "Sakhir",
+   "Shanghai",
+   "Silverstone",
+   "Singapore",
+   "Spa-Francorchamps",
+   "Spielberg",
+   "Suzuka",
+   "Yas Marina Circuit",
+   "Zandvoort"
+  ],
+  "compound": [
+   "SOFT",
+   "MEDIUM",
+   "HARD",
+   "INTERMEDIATE",
+   "WET"
+  ],
+  "track_temp": 35.2,
+  "max_lap": 79,
+  "horizon": 3
+ },
+ "example": {
+  "circuit": "Suzuka",
+  "compound": "MEDIUM",
+  "lap_number": 18,
+  "laps_remaining": 35,
+  "tyre_age": 18,
+  "stint_number": 1,
+  "position": 6,
+  "track_temp": 32.0,
+  "rain": 0,
+  "lap_delta": 0.4
+ },
+ "versions": {
+  "python": "3.12.10",
+  "scikit-learn": "1.10.0",
+  "pandas": "3.1.1",
+  "numpy": "2.5.3"
+ },
+ "random_state": 42,
+ "trained_at": "2026-12-21T14:28:08+00:00",
+ "rows": 104066,
+ "extra": {}
+}
