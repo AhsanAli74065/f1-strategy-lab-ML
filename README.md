@@ -1,6 +1,6 @@
 # F1 Strategy Lab
 
-An **ETL pipeline** for Formula 1 race data from the free [OpenF1](https://openf1.org) API, **four scikit-learn
+An **ETL pipeline* for Formula 1 race data from the free [OpenF1](https://openf1.org) API, **four scikit-learn
 machine-learning models** trained on that data, and a dashboard on top: Year → Grand Prix → Driver, plus a
 Prediction tab, a Strategy lab driven by the tyre-degradation model, and a Model report tab.
 
