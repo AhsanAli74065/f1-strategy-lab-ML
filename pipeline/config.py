@@ -8,7 +8,7 @@ numbers, so the code and its explanation can never disagree. Values are read at 
 import os
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent 
 
 
 def _load_env_file(path):
@@ -22,7 +22,7 @@ def _load_env_file(path):
 
 
 _load_env_file(ROOT / ".env")
-# Where state lives. Default = inside the project. On a host with a persistent disk, set the
+# Where the satate  lives. Default = inside the project. On a host with a persistent disk, set the
 # environment variable F1_STATE_DIR to that disk's mount path so data survives restarts.
 STATE_DIR = Path(os.environ.get("F1_STATE_DIR", ROOT))
 CACHE_DIR = STATE_DIR / "cache"                       # raw API responses
