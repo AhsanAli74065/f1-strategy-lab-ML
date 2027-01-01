@@ -172,3 +172,4 @@ Adjusted time = lap time + 0.03 s × lap number (an assumption). A lap is remove
 * The frontend smoke test stubs Chart.js and the canvas; the real drawing has not been checked in a real browser.
 ## Project Update
 Repository documentation updated.
+
